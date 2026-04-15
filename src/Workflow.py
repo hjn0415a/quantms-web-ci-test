@@ -17,7 +17,7 @@ from src.common.results_helpers import parse_idxml, build_spectra_cache
 from openms_insight import Table, Heatmap, LinePlot, SequenceView
 
 # params = page_setup()
-class WorkflowTest(WorkflowManager):
+class Workflow(WorkflowManager):
 
     def __init__(self) -> None:
         super().__init__("TOPP Workflow", st.session_state["workspace"])
